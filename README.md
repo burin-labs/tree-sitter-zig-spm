@@ -16,4 +16,5 @@ Then add `TreeSitterZig` as a dependency of your target.
 
 ## License
 
-MIT
+MIT. The vendored grammar is © 2024 Amaan Qureshi, and the package
+wrapper is © 2026 Burin Labs contributors. See [`LICENSE`](LICENSE).
