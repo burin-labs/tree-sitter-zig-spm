@@ -8,7 +8,7 @@ build it without needing `tree-sitter-cli`.
 ## Upstream
 
 - **Repo:** https://github.com/tree-sitter-grammars/tree-sitter-zig
-- **License:** see upstream `LICENSE`
+- **License:** MIT, `LICENSE`; copied to this repo's `LICENSE`
 
 ## Vendored commit
 
@@ -37,6 +37,9 @@ cp src/parser.c        "$THIS_REPO/Sources/TreeSitterZig/src/parser.c"
 cp src/tree_sitter/*.h "$THIS_REPO/Sources/TreeSitterZig/src/tree_sitter/" 2>/dev/null || true
 # If the grammar ships a custom scanner, copy that too:
 [ -f src/scanner.c ] && cp src/scanner.c "$THIS_REPO/Sources/TreeSitterZig/src/scanner.c"
+
+# Carry license changes over, keeping the wrapper's copyright line:
+diff LICENSE "$THIS_REPO/LICENSE"
 
 # Update this file with the new SHA.
 sed -i '' "s|Last reviewed commit | \`.*\`|Last reviewed commit | \`${UPSTREAM_SHA}\`|" "$THIS_REPO/UPSTREAM.md"
